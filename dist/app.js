@@ -203,3 +203,13 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden){resetIfNe
 // Catch midnight while the page is open, including after device sleep.
 setInterval(resetIfNewDay,15000);
 $('year').textContent=new Date().getFullYear();buildWheel();saveState();render();
+
+// Enable home-screen installation and the cached app shell on iOS and Android.
+if ('serviceWorker' in navigator) {
+  const registerAppShell = () => navigator.serviceWorker.register(new URL('./sw.js', import.meta.url), {
+    scope: new URL('./', import.meta.url).href,
+    updateViaCache: 'none'
+  }).catch(() => { /* The website still works when service workers are unavailable. */ });
+  if (document.readyState === 'complete') registerAppShell();
+  else window.addEventListener('load', registerAppShell, { once: true });
+}

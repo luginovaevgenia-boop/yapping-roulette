@@ -78,3 +78,5 @@ Verification: source assets, element IDs, heading measurements, Cyrillic coverag
 User feedback adjustments: the download action is a single centered button labeled «Скачать карточку для сторис»; no Share action. Instagram authorship is visibly underlined and clickable. Closing author copy uses black Golos text on the coral field; the coral Caveat style is scoped only to the yellow-side tagline.
 
 The «Your topic today» result-ticket label uses the coral-red background and black Caveat lettering to distinguish it from the black selected-topic button.
+
+Home-screen icon: opaque lemon-yellow square with a centered black studio microphone. The operating system applies rounded or adaptive masks. A safe central mark is shared by iOS 180px touch icons and Android 192/512px app icons. No tiny lettering, decorative stars or extra badges.
