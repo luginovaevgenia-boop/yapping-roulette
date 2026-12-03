@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFFBF2">
+<meta name="description" content="Тебе точно есть что сказать. Крути Yapping Roulette и выбирай тему для разговорного Reels. Три новые попытки каждый день.">
+<title>Yapping Roulette — Тебе точно есть что сказать</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/oswald-bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="mic" viewBox="0 0 64 64"><rect x="22" y="5" width="20" height="34" rx="10" fill="currentColor"/><path d="M15 28v3a17 17 0 0 0 34 0v-3M32 48v11M23 59h18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M27 14h10m-10 7h10m-10 7h10" stroke="#FFFBF2" stroke-width="2"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="1"/><path d="M16 8V3H3v13h5"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+<symbol id="spin" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 7M20 3v7h-7"/></symbol>
+
+</defs></svg>
+<header class="site-header shell">
+<a class="brand" href="./" aria-label="Yapping Roulette — главная"><svg aria-hidden="true"><use href="#mic"/></svg><span>YAPPING<br>ROULETTE</span></a>
+<span class="header-note">ТВОЙ ПОВОД ВЫЙТИ В КАДР</span>
+<a class="creator" href="https://www.instagram.com/evgeniya_luginova?cnvx=MWZ3anNvOWNjbHhodA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer"><span>Created by</span> @evgeniya_luginova</a>
+</header>
+<main>
+<section class="hero shell" aria-label="Yapping Roulette — темы для разговорного Reels">
+<div class="hero-copy">
+<p class="hello">Hello, yapper!</p>
+<h1>YAPPING<br>ROULETTE</h1>
+<h2><span>Тебе точно есть</span><br><span>что сказать.</span></h2>
+<div class="hero-bottom"><p class="intro">Меньше думать о теме.<br>Больше — быть собой в кадре.</p><a class="hero-cta" href="#roulette">Найти свою тему</a></div>
+</div>
+<div class="portrait-stage">
+<div class="portrait-ground" aria-hidden="true"></div>
+<img class="hero-portrait" src="assets/yapper.webp" alt="Девушка в белых очках и голубом свитере с микрофоном" width="1024" height="1280" fetchpriority="high">
+<div class="smile-seal" aria-hidden="true"><span>YOUR VOICE</span><svg viewBox="0 0 64 64"><path d="M21 21v5m22-5v5M18 37q14 22 29-1" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg><span>YOUR RULES</span></div>
+<div class="portrait-note" aria-hidden="true">Твой голос —<br>это твоя<br>суперсила.</div>
+<svg class="hero-loop" viewBox="0 0 100 80" aria-hidden="true"><path d="M5 67C56 83 75 4 47 10S34 58 76 41Q88 34 92 13m-11 9 12-11 2 15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+</section>
+<section class="how-it-works shell" aria-label="Как пользоваться рулеткой">
+<h2>ВСЁ<br>ПРОСТО</h2>
+<div class="how-step"><span class="step-icon step-yellow"><svg class="icon" aria-hidden="true"><use href="#check"/></svg></span><div><h3>ВЫБЕРИ<br>НАПРАВЛЕНИЕ</h3><p>Деньги, мечты или отношения?</p></div></div>
+<div class="how-step"><span class="step-icon step-blue"><svg class="icon" aria-hidden="true"><use href="#spin"/></svg></span><div><h3>КРУТИ<br>РУЛЕТКУ</h3><p>Три попытки найти свою тему.</p></div></div>
+<div class="how-step"><span class="step-icon step-red"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg></span><div><h3>ПРОСТО<br>РАССКАЖИ</h3><p>Твоя история уже интересна.</p></div></div>
+</section>
+<div class="play-area">
+<section class="roulette-section shell" id="roulette" aria-labelledby="roulette-heading">
+<div class="roulette-copy">
+<p class="section-handwritten">Pick your vibe</p>
+<h2 id="roulette-heading">КРУТИ. <br>БОЛТАЙ. <br>ВЫКЛАДЫВАЙ.</h2>
+<div class="spin-controls">
+<div class="direction-field"><label for="direction-select">О чём хочешь поболтать?</label><div class="direction-select-wrap"><select id="direction-select" aria-describedby="direction-hint"><option value="">Выбери направление</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></div><p id="direction-hint">Сначала направление, потом — вращение.</p></div>
+<div class="attempts"><span>Твои попытки на сегодня</span><div class="attempt-tokens" id="attempt-tokens" aria-label="Осталось 3 попытки"><span>1</span><span>2</span><span>3</span></div></div>
+<button class="spin-button" id="spin-button" disabled><svg class="icon" aria-hidden="true"><use href="#spin"/></svg><span>Крутить рулетку</span></button>
+<p class="spin-caption" id="spin-caption">3 попытки. Любая тема — твоя. Новые — завтра.</p>
+</div>
+</div>
+<div class="roulette-stage" id="roulette-stage">
+<span class="talk-sticker" aria-hidden="true">let’s<br>talk!</span>
+<div class="wheel-wrap"><div class="pointer" aria-hidden="true"></div><svg id="wheel" class="wheel" viewBox="0 0 500 500" aria-hidden="true"></svg><div class="wheel-hub" aria-hidden="true"><svg><use href="#mic"/></svg></div></div>
+<div class="stage-caption" id="stage-caption"><span class="handwritten">Ну что, поболтаем?</span><svg class="caption-line" viewBox="0 0 88 60" aria-hidden="true"><path d="M4 48C38 57 70 40 65 6m-13 9L65 5l9 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="topic-result" id="topic-result" hidden aria-live="polite"></div>
+</div>
+</section>
+<section class="topics-section shell" id="today" aria-labelledby="today-heading">
+<div class="topics-heading"><div><h2 id="today-heading">ТВОИ ТЕМЫ СЕГОДНЯ</h2><p id="topics-description">Три шанса найти ту самую. Выбрать можно любую.</p></div><span class="topic-count" id="topic-count">0 / 3</span></div>
+<div class="topics-grid" id="topics-grid"></div>
+<div class="selection-tools" id="selection-tools" hidden><div class="selection-info"><svg class="icon" aria-hidden="true"><use href="#check"/></svg><div><strong>Есть тема. Теперь — твой выход!</strong><p>Скачай карточку с выбранной темой для сторис.</p></div></div><div class="selection-actions"><button class="outline-button" id="download-button"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Скачать карточку для сторис</button><button class="text-button" id="change-button">Выбрать другую из выпавших</button></div></div>
+</section>
+</div>
+<section class="closing-band"><div class="closing shell"><div><h2>НЕ ИЩИ<br>ИДЕАЛЬНЫЕ СЛОВА.</h2><p>Начни со своих!</p></div><div class="closing-author"><span>CREATED BY</span><a href="https://www.instagram.com/evgeniya_luginova?cnvx=MWZ3anNvOWNjbHhodA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">@evgeniya_luginova</a><p>Крути. Болтай. Выкладывай.<br>А главное — оставайся собой.</p></div></div></section>
+</main>
+<footer class="site-footer shell"><span>YAPPING ROULETTE © <span id="year">2026</span></span><span>ТВОЙ ГОЛОС. ТВОИ ПРАВИЛА.</span><a href="#roulette">Готова поболтать?</a></footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<p class="storage-notice shell" id="storage-notice" role="status" hidden>Браузер не разрешает сохранение. Темы доступны, пока открыта эта вкладка.</p>
+<dialog id="copy-dialog"><form method="dialog"><h2>Скопируй свою тему</h2><p>Зажми текст или выдели его и нажми «Копировать».</p><textarea id="copy-text" readonly aria-label="Тема для копирования"></textarea><button class="outline-button">Готово</button></form></dialog>
+</body></html>
