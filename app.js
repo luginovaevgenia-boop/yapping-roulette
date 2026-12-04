@@ -1,5 +1,5 @@
-import { topics, categories, directions, topicsForDirection } from './topics.js';
-import { STORAGE_KEY, MAX_SPINS, localDate, freshState, normalizeState, drawTopic, resultTopicId } from './state.js';
+import { topics, categories, directions, topicsForDirection } from './topics.js?v=topics-20261204';
+import { STORAGE_KEY, MAX_SPINS, localDate, freshState, normalizeState, drawTopic, resultTopicId } from './state.js?v=topics-20261204';
 const $ = id => document.getElementById(id);
 const icon = name => `<svg class="icon" aria-hidden="true"><use href="#${name}"/></svg>`;
 const topicById = id => topics.find(topic => topic.id === id);

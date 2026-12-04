@@ -1,8 +1,8 @@
 // Bump the version when changing app-shell files in a future release.
 const CACHE_PREFIX = 'yapping-roulette-app-shell-';
-const CACHE_NAME = CACHE_PREFIX + 'v1';
+const CACHE_NAME = CACHE_PREFIX + 'v2';
 const APP_FILES = [
-  './', './index.html', './style.css', './app.js', './state.js', './topics.js',
+  './', './index.html', './style.css', './app.js?v=topics-20261204', './state.js?v=topics-20261204', './topics.js?v=topics-20261204',
   './manifest.webmanifest', './assets/favicon.svg', './assets/favicon-32.png',
   './assets/apple-touch-icon.png', './assets/app-icon-192.png', './assets/app-icon-512.png',
   './assets/oswald-bold.ttf', './assets/golos.ttf', './assets/golos-bold.ttf',
