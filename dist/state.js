@@ -1,4 +1,4 @@
-import { topics, directions, topicsForDirection } from './topics.js';
+import { topics, directions, topicsForDirection } from './topics.js?v=topics-20261204';
 export const STORAGE_KEY = 'yapping-roulette:v1';
 export const MAX_SPINS = 3;
 export const localDate = (date = new Date()) => `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
